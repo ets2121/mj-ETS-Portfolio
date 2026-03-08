@@ -1,0 +1,46 @@
+[
+    {
+        "id": "svc-1",
+        "title": "Front-End Development",
+        "description": "Crafting pixel-perfect, highly interactive user interfaces using React, TypeScript, and Framer Motion.",
+        "icon": "Code",
+        "features": [
+            "Responsive Design",
+            "Advanced Animations",
+            "Performance Optimization"
+        ]
+    },
+    {
+        "id": "svc-2",
+        "title": "Full-Stack Solutions",
+        "description": "Building robust, end-to-end web applications with modern back-end architectures and scalable databases.",
+        "icon": "Layers",
+        "features": [
+            "API Design",
+            "Database Modeling",
+            "Auth Integration"
+        ]
+    },
+    {
+        "id": "svc-3",
+        "title": "UI/UX Consultations",
+        "description": "Bridging the gap between engineering and design to create intuitive, premium user journeys.",
+        "icon": "Layout",
+        "features": [
+            "Design Systems",
+            "Prototyping",
+            "UX Audits"
+        ]
+    },
+    {
+        "id": "svc-4",
+        "title": "Technical SEO & Performance",
+        "description": "Optimizing web applications for maximum visibility and lightning-fast core web vitals.",
+        "icon": "Zap",
+        "features": [
+            "SEO Audit",
+            "Image Optimization",
+            "Code Splitting"
+        ]
+    }
+]

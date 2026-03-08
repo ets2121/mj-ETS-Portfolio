@@ -1,0 +1,32 @@
+[
+    {
+        "id": "web-1",
+        "title": "Mastering Micro-Frontends in Enterprise React Apps",
+        "role": "Speaker",
+        "event": "React Advanced Conference",
+        "date": "2023-10",
+        "url": "https://youtube.com/example-video-1",
+        "image": "/assets/images/webinars/react-conf.jpg",
+        "description": "A 45-minute deep-dive into scaling React applications across multiple autonomous teams using module federation."
+    },
+    {
+        "id": "web-2",
+        "title": "Building Accessible Components with Radix UI",
+        "role": "Guest Lecturer",
+        "event": "Frontend Masters",
+        "date": "2023-04",
+        "url": "https://frontendmasters.com/course/accessibility",
+        "image": "/assets/images/webinars/a11y.jpg",
+        "description": "Taught a 2-hour interactive workshop on achieving strict WCAG compliance without sacrificing modern UI aesthetics."
+    },
+    {
+        "id": "web-3",
+        "title": "The Future of Web Performance: Vite & Server Components",
+        "role": "Panelist",
+        "event": "JSWorld Conference",
+        "date": "2022-11",
+        "url": "https://jsworldconference.com/videos/vite-rsc",
+        "image": "/assets/images/webinars/jsworld.jpg",
+        "description": "Participated in a roundtable discussion with core contributors about the shift from Webpack to Vite and the rise of RSCs."
+    }
+]

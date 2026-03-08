@@ -1,0 +1,38 @@
+[
+    {
+        "step": "01",
+        "title": "Discovery & Strategy",
+        "description": "We dive deep into your vision, target audience, and business goals to map out a winning technical strategy.",
+        "icon": "Search"
+    },
+    {
+        "step": "02",
+        "title": "Architecture & Planning",
+        "description": "Defining the technical stack, data models, and user journeys to ensure a scalable and robust foundation.",
+        "icon": "Map"
+    },
+    {
+        "step": "03",
+        "title": "Design & Prototyping",
+        "description": "Crafting high-fidelity, interactive prototypes that bring your brand to life with premium aesthetics.",
+        "icon": "PenTool"
+    },
+    {
+        "step": "04",
+        "title": "Agile Development",
+        "description": "Turning designs into reality with clean, performant code while keeping you updated at every milestone.",
+        "icon": "Code2"
+    },
+    {
+        "step": "05",
+        "title": "QA & Optimization",
+        "description": "Rigorous testing for performance, security, and responsiveness across all modern devices and browsers.",
+        "icon": "ShieldCheck"
+    },
+    {
+        "step": "06",
+        "title": "Launch & Evolution",
+        "description": "Deploying to production with zero downtime and providing ongoing support for future growth.",
+        "icon": "Rocket"
+    }
+]

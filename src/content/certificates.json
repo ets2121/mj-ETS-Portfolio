@@ -1,0 +1,74 @@
+[
+    {
+        "id": "cert-1",
+        "title": "Social Media Content Creation using AI",
+        "issuer": "DICT Region 2-Isabela Provincial Office",
+        "date": "Apr 2024",
+        "url": "",
+        "image": "/assets/images/certificates/webiar-social-media-content-creation_page-0001.jpg",
+        "category": "Webinar Certificates"
+    },
+    {
+        "id": "cert-2",
+        "title": "Learning the Fundamentals of Graphic Design",
+        "issuer": "DICT Region 2 - Quirino Provincial Office",
+        "date": "Apr 2024",
+        "url": "",
+        "image": "/assets/images/certificates/webinar-fundamental-Graphic-design.png",
+        "category": "Webinar Certificates"
+    },
+    {
+        "id": "cert-3",
+        "title": "Women Empowerment: Igniting Your Entrepreneurial Spirit",
+        "issuer": "DICT Region 2 - Quirino Provincial Office",
+        "date": "Mar 2024",
+        "url": "",
+        "image": "/assets/images/certificates/Women-Empowerment-Igniting-Your-Entrepreneurial-Spirit.png",
+        "category": "Webinar Certificates"
+    },
+    {
+        "id": "cert-4",
+        "title": "Python Essentials 1",
+        "issuer": "Cisco Networking Academy / DICT-ITU DTC Initiative",
+        "date": "Apr 2024",
+        "url": "",
+        "image": "/assets/images/certificates/Python_Essentials_1_certificate_page-0001.jpg",
+        "category": "Courses & Badges"
+    },
+    {
+        "id": "cert-5",
+        "title": "Python Essentials 1 Badge",
+        "issuer": "Cisco Networking Academy",
+        "date": "Apr 2024",
+        "url": "",
+        "image": "/assets/images/certificates/python_essentials_1_badge.png",
+        "category": "Courses & Badges"
+    },
+    {
+        "id": "cert-6",
+        "title": "PHP",
+        "issuer": "SoloLearn",
+        "date": "Dec 2022",
+        "url": "",
+        "image": "/assets/images/certificates/SoloLearn-PHP-cert.png",
+        "category": "Courses & Badges"
+    },
+    {
+        "id": "cert-7",
+        "title": "HTML",
+        "issuer": "SoloLearn",
+        "date": "May 2022",
+        "url": "",
+        "image": "/assets/images/certificates/SoloLearn-HTML5.png",
+        "category": "Courses & Badges"
+    },
+    {
+        "id": "cert-8",
+        "title": "Programming Language Competition: Prelude to Hackathon (Java Category)",
+        "issuer": "Philippine Consortium for Science, Mathematics and Technology (PCSMT)",
+        "date": "Dec 2021",
+        "url": "",
+        "image": "/assets/images/certificates/participation-during-the-SciMaTech-air-2021.png",
+        "category": "Other Certificates"
+    }
+]

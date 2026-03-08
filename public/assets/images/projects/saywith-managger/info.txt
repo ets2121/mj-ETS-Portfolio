@@ -1,0 +1,29 @@
+Title: SayWith Manager
+
+Short description: A media management platform that allows users to create, edit, and manage multimedia content entries with templates, uploads, and status toggles.
+
+Key features:
+
+Add new content via a structured form
+
+Edit existing entries in the database
+
+Upload images/videos, audio (MP3), and subtitle/text files (SRT)
+
+Choose or manually enter templates
+
+Enable/disable content status
+
+Save and manage all entries in one place
+
+Tech stack (inferred from deployment):
+
+Front-end: Reactjs,  Tailwind css
+
+Back-end: Nodejs, Nextjs
+
+Database: Firebase realtime database
+
+GitHub repo: https://github.com/Markjohn2121/Saywith-managev2
+
+Live URL: https://saywith-managev2-4ne7.vercel.app

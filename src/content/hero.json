@@ -1,0 +1,25 @@
+{
+    "name": "MARK JOHN VALDEZ",
+    "title": [
+        "Web Developer @ EasyTech Solutions",
+        "Full-Stack Developer",
+        "Digital Solutions Architect",
+        "Problem Solver",
+        "Functional Web Solutions"
+    ],
+    "tagline": "Building Smart Digital Solutions for Businesses",
+    "description": "Hello! I'm Mark John Valdez, a web developer @ EasyTech Solutions, where I build smart digital solutions for businesses and organizations. I focus on developing modern websites, custom systems, and automation tools designed to help small and medium businesses operate more efficiently and grow their online presence.",
+    "profileImage": "/assets/images/profile/profile-main.png",
+    "backgroundImage": "/assets/images/hero/hero_5.png",
+    "experienceBadge": "Web dev • EasyTech Solutions",
+    "cta": {
+        "primary": { 
+            "label": "View My Work",
+            "link": "#projects"
+        },
+        "secondary": {
+            "label": "Download Resume",
+            "link": "/resume.pdf"
+        }
+    }
+}

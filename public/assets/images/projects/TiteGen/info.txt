@@ -1,0 +1,20 @@
+Title: titleGen-Ai
+
+Short Description: A Next.js starter project built with Firebase Studio for generating AI-powered titles.
+
+Key Features:
+
+AI-powered title generation
+Next.js framework integration
+Firebase backend integration
+TypeScript support
+Modern web application
+Exact Tech Stack:
+
+Front-end: Next.js, TypeScript, React
+Back-end: Firebase
+Database: Firebase (implied from description)
+Language: TypeScript (primary language)
+GitHub Repo: https://github.com/ets2121/titleGen-Ai
+
+Live URL: https://titlegen.vercel.app

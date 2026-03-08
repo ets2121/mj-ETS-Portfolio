@@ -1,0 +1,21 @@
+Title: SayWith QR
+
+Short description: A web application for generating artistic QR codes by embedding encoded content into customizable SVG templates, with optional image backgrounds.
+
+Key features:
+
+Input text or data to generate QR codes
+
+Apply custom SVG templates for design flexibility
+
+Upload background images and enable/disable their use
+
+Produce visually distinctive QR codes that merge functionality with design
+
+Exact Tech stack (inferred):
+
+Nextjs, Tailwind css
+
+GitHub repo: https://github.com/Markjohn2121/SayWithQRv2
+
+Live URL: https://saywithqrv2.vercel.app

@@ -1,0 +1,20 @@
+Here’s the short version you asked for:
+
+### 📌 Short Description  
+AffiLink is a platform that lets you easily create and customize your own affiliate store to showcase products and earn commissions.
+
+### ⚙️ Key Features (short)  
+- Custom store branding (logos, colors, domains)  
+- Easy product management with affiliate links  
+- Multiple design themes  
+- Built-in SEO tools  
+- Integration with popular affiliate networks  
+- Organized product categories  
+
+Would you like me to also condense this into a **one‑liner pitch** you could use when explaining AffiLink to someone quickly?
+
+
+Github: https://github.com/Markjohn2121/affilink-platform
+Live:https://affilink-olive.vercel.app/
+
+tech Stack:Reactjs, firebase rtd, tailwind, typescript

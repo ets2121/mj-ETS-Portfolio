@@ -1,0 +1,74 @@
+{
+    "frontend": [
+        {
+            "name": "React.js",
+            "icon": "/assets/images/icon/React.svg"
+        },
+        {
+            "name": "Next.js",
+            "icon": "/assets/images/icon/Next.js.svg"
+        },
+        {
+            "name": "JavaScript",
+            "icon": "/assets/images/icon/JavaScript.svg"
+        },
+        {
+            "name": "HTML5",
+            "icon": "/assets/images/icon/HTML5.svg"
+        },
+        {
+            "name": "CSS3",
+            "icon": "/assets/images/icon/CSS3.svg"
+        },
+        {
+            "name": "Bootstrap",
+            "icon": "/assets/images/icon/Bootstrap.svg"
+        },
+        {
+            "name": "Tailwind CSS",
+            "icon": "/assets/images/icon/Tailwind CSS.svg"
+        },
+        {
+            "name": "jQuery",
+            "icon": "/assets/images/icon/jQuery.svg"
+        }
+    ],
+    "backend": [
+        {
+            "name": "Node.js",
+            "icon": "/assets/images/icon/Node.js.svg"
+        },
+        {
+            "name": "PHP",
+            "icon": "/assets/images/icon/PHP.svg"
+        },
+        {
+            "name": "Laravel",
+            "icon": "/assets/images/icon/Laravel.svg"
+        },
+        {
+            "name": "Python",
+            "icon": "/assets/images/icon/Python.svg"
+        }
+    ],
+    "database": [
+        {
+            "name": "MySQL",
+            "icon": "/assets/images/icon/MySQL.svg"
+        },
+        {
+            "name": "PostgreSQL",
+            "icon": "/assets/images/icon/PostgresSQL.svg"
+        }
+    ],
+    "tools": [
+        {
+            "name": "GitHub",
+            "icon": "/assets/images/icon/GitHub.svg"
+        },
+        {
+            "name": "Postman",
+            "icon": "/assets/images/icon/Postman.svg"
+        }
+    ]
+}

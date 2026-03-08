@@ -1,0 +1,220 @@
+[
+    {
+        "id": "affilink-platform",
+        "title": "AffiLink",
+        "description": "AffiLink is a platform that lets you easily create and customize your own affiliate store to showcase products and earn commissions.",
+        "techStack": [
+            "React",
+            "Firebase RD",
+            "Tailwind CSS",
+            "TypeScript"
+        ],
+        "thumbnail": "/assets/images/projects/affilink/thumbnail.png",
+        "images": [
+            "/assets/images/projects/affilink/1.png",
+            "/assets/images/projects/affilink/2.png",
+            "/assets/images/projects/affilink/3.png",
+            "/assets/images/projects/affilink/4.png",
+            "/assets/images/projects/affilink/5.png",
+            "/assets/images/projects/affilink/6.png",
+            "/assets/images/projects/affilink/7.png",
+            "/assets/images/projects/affilink/8.png",
+            "/assets/images/projects/affilink/9.png",
+            "/assets/images/projects/affilink/10.png",
+            "/assets/images/projects/affilink/11.png",
+            "/assets/images/projects/affilink/12.png"
+        ],
+        "github": "https://github.com/Markjohn2121/affilink-platform",
+        "live": "https://affilink-olive.vercel.app/",
+        "features": [
+            "Custom store branding (logos, colors, domains)",
+            "Easy product management with affiliate links",
+            "Multiple design themes",
+            "Built-in SEO tools",
+            "Integration with popular affiliate networks"
+        ],
+        "status": "Completed",
+        "category": "Personal",
+        "selected": true,
+        "isAvailable": true
+    },
+    {
+        "id": "capstone-idea-spark",
+        "title": "Capstone Idea Spark",
+        "description": "A web application designed to help generate and brainstorm capstone project ideas. Built as a modern, interactive web application using AI-assisted development tools.",
+        "techStack": [
+            "React",
+            "TypeScript",
+            "Vite",
+            "Tailwind CSS",
+            "shadcn-ui"
+        ],
+        "thumbnail": "/assets/images/projects/capstone-idea-generator/thumbnail.png",
+        "images": [
+            "/assets/images/projects/capstone-idea-generator/1.png",
+            "/assets/images/projects/capstone-idea-generator/2.png"
+        ],
+        "github": "https://github.com/Markjohn2121/capstone-idea-spark",
+        "live": "https://capstone-idea-generator.vercel.app",
+        "features": [
+            "Interactive idea generation interface",
+            "Modern web responsive UI design",
+            "Easy-to-use prompting interface",
+            "Real-time collaboration through Lovable"
+        ],
+        "status": "Completed",
+        "category": "Personal",
+        "selected": true,
+        "isAvailable": true
+    },
+    {
+        "id": "vow-for-you",
+        "title": "Vow For You",
+        "description": "Vow For You is a seasonal platform where users create a profile, share a personal link, and receive anonymous sweet messages that unlock only on Valentine’s Day (February 14).",
+        "techStack": [
+            "React",
+            "TypeScript",
+            "Firebase RD",
+            "Tailwind CSS"
+        ],
+        "thumbnail": "/assets/images/projects/VowForYou/thumbnail.png",
+        "images": [
+            "/assets/images/projects/VowForYou/1.png",
+            "/assets/images/projects/VowForYou/2.png",
+            "/assets/images/projects/VowForYou/3.png",
+            "/assets/images/projects/VowForYou/4.png",
+            "/assets/images/projects/VowForYou/5.png",
+            "/assets/images/projects/VowForYou/6.png"
+        ],
+        "github": "https://github.com/Markjohn2121/anonymous-vows",
+        "live": "https://vowforyou.vercel.app/?section=home",
+        "features": [
+            "Simple profile creation with unique links",
+            "Anonymous message collection",
+            "Messages revealed exclusively on Valentine's Day",
+            "Social share integration"
+        ],
+        "status": "Completed",
+        "category": "Personal",
+        "selected": true,
+        "isAvailable": true
+    },
+    {
+        "id": "online-alumni-tracker",
+        "title": "Alumni-Tracer",
+        "description": "A comprehensive alumni tracking and management system designed to track, manage, and engage with alumni networks.",
+        "techStack": [
+            "Alpine.js",
+            "Laravel",
+            "PHP",
+            "MySQL"
+        ],
+        "thumbnail": "/assets/images/projects/Online-Alumni-Tracker/thumbnail.png",
+        "images": [
+            "/assets/images/projects/Online-Alumni-Tracker/1.png",
+            "/assets/images/projects/Online-Alumni-Tracker/2.png",
+            "/assets/images/projects/Online-Alumni-Tracker/3.png",
+            "/assets/images/projects/Online-Alumni-Tracker/4.png",
+            "/assets/images/projects/Online-Alumni-Tracker/5.png",
+            "/assets/images/projects/Online-Alumni-Tracker/6.png",
+            "/assets/images/projects/Online-Alumni-Tracker/7.png",
+            "/assets/images/projects/Online-Alumni-Tracker/8.png"
+        ],
+        "github": "https://github.com/ets2121/Alumni-tracer",
+        "live": "",
+        "features": [
+            "Alumni Record Management",
+            "Employment Tracking",
+            "Event Management",
+            "Dashboard Analytics",
+            "Role-based access control"
+        ],
+        "status": "Completed",
+        "category": "Personal",
+        "selected": true,
+        "isAvailable": true
+    },
+    {
+        "id": "saywith-manager",
+        "title": "SayWith Manager",
+        "description": "A media management platform that allows users to create, edit, and manage multimedia content entries with templates and uploads.",
+        "techStack": [
+            "React",
+            "Node.js",
+            "Next.js",
+            "Firebase RD",
+            "Tailwind CSS"
+        ],
+        "thumbnail": "/assets/images/projects/saywith-managger/thumbnail.png",
+        "images": [
+            "/assets/images/projects/saywith-managger/1.png",
+            "/assets/images/projects/saywith-managger/2.png"
+        ],
+        "github": "https://github.com/Markjohn2121/Saywith-managev2",
+        "live": "https://saywith-managev2-4ne7.vercel.app",
+        "features": [
+            "Multimedia content management",
+            "Template selection system",
+            "Upload images/videos/audio",
+            "Enable/disable content status",
+            "Consolidated dashboard view"
+        ],
+        "status": "Completed",
+        "category": "Personal",
+        "selected": false,
+        "isAvailable": true
+    },
+    {
+        "id": "saywith-qr",
+        "title": "SayWith QR",
+        "description": "A web application for generating artistic QR codes by embedding encoded content into customizable SVG templates.",
+        "techStack": [
+            "Next.js",
+            "Tailwind CSS"
+        ],
+        "thumbnail": "/assets/images/projects/saywith-qr/thumbnail.png",
+        "images": [
+            "/assets/images/projects/saywith-qr/1.png",
+            "/assets/images/projects/saywith-qr/2.png",
+            "/assets/images/projects/saywith-qr/3.png"
+        ],
+        "github": "https://github.com/Markjohn2121/SayWithQRv2",
+        "live": "https://saywithqrv2.vercel.app",
+        "features": [
+            "Artistic QR code generation",
+            "Custom SVG templates",
+            "Background image support",
+            "Functional and aesthetic design merge"
+        ],
+        "status": "Completed",
+        "category": "Personal",
+        "selected": false,
+        "isAvailable": true
+    },
+    {
+        "id": "titlegen-ai",
+        "title": "titleGen-Ai",
+        "description": "A Next.js starter project built with Firebase Studio for generating AI-powered titles.",
+        "techStack": [
+            "Next.js",
+            "TypeScript",
+            "Firebase"
+        ],
+        "thumbnail": "/assets/images/projects/TiteGen/thumbnail.png",
+        "images": [
+            "/assets/images/projects/TiteGen/1.png"
+        ],
+        "github": "https://github.com/ets2121/titleGen-Ai",
+        "live": "https://titlegen.vercel.app",
+        "features": [
+            "AI-powered title generation",
+            "Firebase backend integration",
+            "TypeScript support",
+            "Modern web framework integration"
+        ],
+        "status": "Completed",
+        "category": "Personal",
+        "selected": false,
+        "isAvailable": true
+    }
+]

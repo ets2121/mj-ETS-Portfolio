@@ -1,0 +1,23 @@
+[
+    {
+        "id": "test-1",
+        "name": "Sarah Jenkins",
+        "role": "CTO at Nexus SaaS",
+        "image": "/assets/images/testimonials/sarah.jpg",
+        "text": "{{YOUR_NAME}} is an exceptional engineer. They didn't just rebuild our frontend architecture; they fundamentally improved how our engineering and design teams collaborate. The performance gains were immediate and massive."
+    },
+    {
+        "id": "test-2",
+        "name": "David Chen",
+        "role": "Lead Product Designer at Orbit",
+        "image": "/assets/images/testimonials/david.jpg",
+        "text": "It's rare to find a developer who truly understands design details. {{YOUR_NAME}} brought my Figma mockups to life perfectly, adding subtle micro-interactions that made the final product feel incredibly premium."
+    },
+    {
+        "id": "test-3",
+        "name": "Elena Rodriguez",
+        "role": "Founder, Luxe Real Estate",
+        "image": "/assets/images/testimonials/elena.jpg",
+        "text": "Hiring {{YOUR_NAME}} was the best technical decision we made. They scoped the project perfectly, communicated constantly, and delivered an application that completely transformed our digital presence and lead generation."
+    }
+]

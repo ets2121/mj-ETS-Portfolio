@@ -1,0 +1,26 @@
+[
+    {
+        "id": "exp-1",
+        "role": "Founder / Web Developer",
+        "company": "EasyTech Solutions",
+        "location": "Remote / Local",
+        "startDate": "2023-01",
+        "endDate": "Present",
+        "description": "I design and develop web-based systems and digital solutions for businesses and organizations. My work focuses on building efficient, scalable, and user-friendly applications that help solve real operational challenges.",
+        "achievements": [
+            "Development of custom web systems",
+            "Building modern websites for organizations",
+            "Creating automation tools and business solutions",
+            "Designing user-friendly interfaces and system workflows"
+        ],
+        "technologies": [
+            "React",
+            "Next.js",
+            "TypeScript",
+            "Tailwind CSS",
+            "Node.js",
+            "PostgreSQL",
+            "Automation"
+        ]
+    }
+]

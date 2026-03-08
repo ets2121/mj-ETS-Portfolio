@@ -1,0 +1,29 @@
+Title: Capstone Idea Spark
+
+Short Description: A web application designed to help generate and brainstorm capstone project ideas. Built as a modern, interactive web application using AI-assisted development tools.
+
+Key Features:
+
+Interactive idea generation interface
+Built with modern web technologies
+Responsive UI design
+Easy-to-use prompting interface for exploring ideas
+Real-time collaboration through Lovable platform
+Exact Tech Stack:
+
+Frontend:
+
+React
+TypeScript
+Vite
+Tailwind CSS
+shadcn-ui (component library)
+Backend:
+
+Node.js (for development server)
+Database:
+
+Not specified in repository (appears to be a frontend-focused application)
+Github Repo: https://github.com/Markjohn2121/capstone-idea-spark
+
+Live URL: https://capstone-idea-generator.vercel.app

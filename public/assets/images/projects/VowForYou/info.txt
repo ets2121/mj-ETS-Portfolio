@@ -1,0 +1,16 @@
+Description
+Vow For You is a seasonal platform where users create a profile, share a personal link, and receive anonymous sweet messages that unlock only on Valentine’s Day (February 14).
+
+⚙️ Key Features
+Simple profile creation with a unique link
+
+Shareable link for friends and loved ones
+
+Anonymous message collection
+
+Messages revealed exclusively on Valentine’s Day
+
+Github: https://github.com/Markjohn2121/anonymous-vows
+Live: https://vowforyou.vercel.app/?section=home
+
+Tech Stack: Reactjs,typescript, firebase rtd, Tailwind
