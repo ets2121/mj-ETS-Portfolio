@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import contactData from '../../content/contact.json';
 import type { ContactContent } from '../../types/global.types';
 import { staggerContainer, slideInLeft, slideInRight, fadeInUp } from '../../animations/motionVariants';
-import { Mail, MapPin, Send, Github, Linkedin, Twitter, ArrowRight, UserCheck, MessageSquare, Globe, Facebook, Instagram, MessageCircle, Phone, MessageSquare as WhatsAppIcon } from 'lucide-react';
+import { Mail, MapPin, Send, Github, Linkedin, Twitter, ArrowRight, UserCheck, MessageSquare, Globe, Facebook, Instagram, MessageCircle, Phone } from 'lucide-react';
 
 interface ContactSectionProps {
     isFullPage?: boolean;
