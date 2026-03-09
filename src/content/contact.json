@@ -12,29 +12,24 @@
             "username": "@ets2121"
         },
         {
-            "platform": "LinkedIn",
-            "url": "https://linkedin.com/in/{{YOUR_NAME}}",
-            "username": "/in/{{YOUR_NAME}}"
-        },
-        {
             "platform": "Facebook",
-            "url": "https://facebook.com/{{YOUR_NAME}}",
-            "username": "@{{YOUR_NAME}}"
+            "url": "https://www.facebook.com/share/181FBKnijG/",
+            "username": "Mark John Valdez"
         },
         {
             "platform": "Instagram",
-            "url": "https://instagram.com/{{YOUR_NAME}}",
-            "username": "@{{YOUR_NAME}}"
+            "url": "https://www.instagram.com/_easytechsolutions",
+            "username": "@_easytechsolutions"
         },
         {
-            "platform": "Messenger",
-            "url": "https://m.me/{{YOUR_NAME}}",
-            "username": "@{{YOUR_NAME}}"
+            "platform": "WhatsApp",
+            "url": "https://wa.me/639266215136",
+            "username": "+63 926 621 5136"
         },
         {
             "platform": "Telegram",
-            "url": "https://t.me/{{YOUR_NAME}}",
-            "username": "@{{YOUR_NAME}}"
+            "url": "https://t.me/easytechsolution",
+            "username": "@easytechsolution"
         }
     ],
     "location": "Quirino province, Philippines"
